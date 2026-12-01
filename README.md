@@ -183,3 +183,10 @@ conectividad/configuracion de MySQL; no se incluye una base de datos de prueba d
 ## Despliegue
 
 Empaqueta como JAR con Java 21 y Maven Wrapper, provisiona MySQL y aplica el esquema compatible, configura las variables de entorno seguras, activa el perfil requerido y ejecuta el JAR detrás de un proxy con HTTPS. Configura supervisión de proceso, logs con redacción de datos sensibles, respaldos y estrategia de migración de base de datos. No hay imagen Docker, pipeline CI/CD, migraciones versionadas ni manifiestos de infraestructura incluidos en el repositorio.
+
+## Créditos
+
+Este repositorio es una copia del proyecto de clase original de
+[@giovannimora0527](https://github.com/giovannimora0527) ([backend2026-83682](https://github.com/giovannimora0527/backend2026-83682)),
+conservada aquí con su historial completo. La autoría de los commits originales
+es suya; los commits posteriores a esta nota son aportes propios.
